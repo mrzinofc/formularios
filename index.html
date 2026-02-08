@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário</title>
+</head>
+<body>
+    <h1>Formulários Épicos</h1>
+    <form action="" method="post">
+        <label for="name">Nome:</label>
+        <input type="text" id="name" name="name"><br><br>
+        <label for="idade">Idade:</label>
+        <input type="text" name="idade" id="idade"><br><br>
+        <label for="email">Email:</label>
+        <input type="email" name="email" id="email"><br><br>
+        <input type="submit" value="Enviar">
+    </form>
+    <h2>Login:</h2>
+    <form action="" method="post">
+        <label for="login">login:</label>
+        <input type="text" name="login" id="login" placeholder="Digite seu usuário"><br><br>
+        <label for="senha">senha:</label>
+        <input type="password" name="senha" id="senha" placeholder="Digite sua senha" maxlength="8"><br><br>
+        <input type="submit" value="Login">
+    </form>
+    <h2>Selecione as Linguagens:</h2>
+    <form action="" method="post">
+        <input type="checkbox" name="linguagem" id="python" value="Python">
+        <label for="python">Python</label><br>
+        <input type="checkbox" name="linguagem" id="java" value="Java">
+        <label for="java">Java</label><br>
+        <input type="checkbox" name="linguagem" id="javascript" value="JavaScript">
+        <label for="javascript">JavaScript</label><br><br>
+        <input type="submit" value="Enviar"> 
+    </form>
+    <h2>Selicione apenas uma linguagem:</h2>
+    <form action="" method="post">
+        <input type="radio" name="linguagem" id="python" value="Python">
+        <label for="python">Python</label><br>
+        <input type="radio" name="linguagem" id="java" value="Java">
+        <label for="java">Java</label><br>
+        <input type="radio" name="linguagem" id="javascript" value="JavaScript">
+        <label for="javascript">JavaScript</label><br><br>
+        <input type="submit" value="Enviar">
+    </form>   
+</body>
+</html>
